@@ -19,7 +19,7 @@
       <a href="#promotions">Promotions</a>
       <a href="#about">About Us</a>
       <a href="#contact">Contact Us</a>
-      <a href="#cart">Cart <span id="cart-count" hidden></span></a>
+      <a href="#cart">Cart</a>
     </nav>
   </header>
 
@@ -35,25 +35,25 @@
     <p class="section-sub">Find the right pair for every day.</p>
     <div class="cat-grid">
 
-      <a href="#shop" data-category="sneakers" class="cat">
+      <a href="#sneakers" class="cat">
         <h3>Sneakers</h3>
         <p>Everyday style for school, work and hangouts.</p>
         <span class="cat-link">Shop sneakers →</span>
       </a>
 
-      <a href="#shop" data-category="casual" class="cat">
+      <a href="#casual" class="cat">
         <h3>Casual Shoes</h3>
         <p>Clean, simple pairs that go with anything.</p>
         <span class="cat-link">Shop casual →</span>
       </a>
 
-      <a href="#shop" data-category="running" class="cat">
+      <a href="#running" class="cat">
         <h3>Running Shoes</h3>
         <p>Light and cushioned for your daily miles.</p>
         <span class="cat-link">Shop running →</span>
       </a>
 
-      <a href="#shop" data-category="sandals" class="cat">
+      <a href="#sandals" class="cat">
         <h3>Sandals</h3>
         <p>Easy, breathable comfort for warm days.</p>
         <span class="cat-link">Shop sandals →</span>
@@ -72,7 +72,7 @@
         <h3>Street Low</h3>
         <p class="sizes">Sizes 5–10</p>
         <p>₱1,299</p>
-        <a href="#shop" data-category="sneakers" class="btn-small">View details</a>
+        <a href="#sneakers" class="btn-small">View details</a>
       </div>
 
       <div class="card">
@@ -80,7 +80,7 @@
         <h3>Daily Walk</h3>
         <p class="sizes">Sizes 6–12</p>
         <p>₱959</p>
-        <a href="#shop" data-category="casual" class="btn-small">View details</a>
+        <a href="#casual" class="btn-small">View details</a>
       </div>
 
       <div class="card">
@@ -88,7 +88,7 @@
         <h3>Shift Runner</h3>
         <p class="sizes">Sizes 6–11</p>
         <p>₱1,499</p>
-        <a href="#shop" data-category="running" class="btn-small">View details</a>
+        <a href="#running" class="btn-small">View details</a>
       </div>
 
       <div class="card">
@@ -96,7 +96,7 @@
         <h3>Breeze Slide</h3>
         <p class="sizes">Sizes 5–11</p>
         <p>₱799</p>
-        <a href="#shop" data-category="sandals" class="btn-small">View details</a>
+        <a href="#sandals" class="btn-small">View details</a>
       </div>
 
     </div>
@@ -105,15 +105,51 @@
   <!-- Shop -->
   <section class="products" id="shop">
     <h2>Shop</h2>
-    <p class="section-sub">Pick a category, choose your size, and add to cart.</p>
-    <p>
-      <button class="btn-small filter-btn" data-cat="all">All</button>
-      <button class="btn-small filter-btn" data-cat="sneakers">Sneakers</button>
-      <button class="btn-small filter-btn" data-cat="casual">Casual</button>
-      <button class="btn-small filter-btn" data-cat="running">Running</button>
-      <button class="btn-small filter-btn" data-cat="sandals">Sandals</button>
-    </p>
-    <div class="grid" id="shop-grid"></div>
+    <p class="section-sub">Browse all our shoes by category.</p>
+
+    <h3 id="sneakers">Sneakers</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="images/S.png" alt="Street Low">
+        <h3>Street Low</h3>
+        <p class="sizes">Sizes 5–10</p>
+        <p>₱1,299</p>
+        <a href="#cart" class="btn-small">Order now</a>
+      </div>
+    </div>
+
+    <h3 id="casual">Casual Shoes</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="images/L.png" alt="Daily Walk">
+        <h3>Daily Walk</h3>
+        <p class="sizes">Sizes 6–12</p>
+        <p>₱959</p>
+        <a href="#cart" class="btn-small">Order now</a>
+      </div>
+    </div>
+
+    <h3 id="running">Running Shoes</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="images/U.png" alt="Shift Runner">
+        <h3>Shift Runner</h3>
+        <p class="sizes">Sizes 6–11</p>
+        <p>₱1,499</p>
+        <a href="#cart" class="btn-small">Order now</a>
+      </div>
+    </div>
+
+    <h3 id="sandals">Sandals</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="images/A.png" alt="Breeze Slide">
+        <h3>Breeze Slide</h3>
+        <p class="sizes">Sizes 5–11</p>
+        <p>₱799</p>
+        <a href="#cart" class="btn-small">Order now</a>
+      </div>
+    </div>
   </section>
 
   <!-- Promotions -->
@@ -121,26 +157,51 @@
     <h2>New arrivals &amp; special offers</h2>
     <p>Be the first to wear our latest styles and enjoy limited-time discounts.</p>
     <p><strong>SHIFT10</strong> – 10% off everything</p>
-    <button class="btn-dark copy-code" data-code="SHIFT10">Use this code</button>
     <p><strong>WELCOME100</strong> – ₱100 off for new customers</p>
-    <button class="btn-dark copy-code" data-code="WELCOME100">Use this code</button>
+    <a href="#cart" class="btn-dark">Order now</a>
   </section>
 
-  <!-- Cart -->
-  <section class="products" id="cart">
+  <!-- Cart / Order form -->
+  <section class="contact" id="cart">
     <h2>Your Cart</h2>
-    <div id="cart-items"></div>
-    <div id="cart-summary" hidden>
-      <p>
-        <input type="text" id="promo-code" placeholder="Promo code">
-        <button id="promo-apply" type="button" class="btn-small">Apply</button>
-      </p>
-      <p id="promo-msg"></p>
-      <p>Subtotal: <span id="sum-subtotal"></span></p>
-      <p>Discount: <span id="sum-discount"></span></p>
-      <p><strong>Total: <span id="sum-total"></span></strong></p>
-      <button id="checkout-btn" type="button" class="btn">Checkout</button>
-    </div>
+    <p>Choose your shoe, size and quantity, then place your order.</p>
+    <form action="#" method="post">
+      <label for="shoe">Shoe</label>
+      <select id="shoe" name="shoe" required>
+        <option value="">-- Select a shoe --</option>
+        <option value="Street Low">Street Low – ₱1,299</option>
+        <option value="Daily Walk">Daily Walk – ₱959</option>
+        <option value="Shift Runner">Shift Runner – ₱1,499</option>
+        <option value="Breeze Slide">Breeze Slide – ₱799</option>
+      </select>
+
+      <label for="size">Size</label>
+      <select id="size" name="size" required>
+        <option value="">-- Select size --</option>
+        <option>5</option>
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+        <option>10</option>
+        <option>11</option>
+        <option>12</option>
+      </select>
+
+      <label for="qty">Quantity</label>
+      <input type="number" id="qty" name="qty" value="1" min="1" max="10" required>
+
+      <label for="promo-code">Promo code (optional)</label>
+      <input type="text" id="promo-code" name="promo" placeholder="SHIFT10 or WELCOME100">
+
+      <label for="order-name">Name</label>
+      <input type="text" id="order-name" name="order-name" required>
+
+      <label for="order-email">Email</label>
+      <input type="email" id="order-email" name="order-email" required>
+
+      <button type="submit" class="btn">Place order</button>
+    </form>
   </section>
 
   <!-- Why -->
@@ -173,7 +234,7 @@
   <section class="contact" id="contact">
     <h2>Have a question?</h2>
     <p>Ask about sizes, prices or orders and we'll get back to you.</p>
-    <form id="contact-form" action="#" method="post">
+    <form action="#" method="post">
       <label for="name">Name</label>
       <input type="text" id="name" name="name" required>
 
@@ -184,7 +245,6 @@
       <textarea id="message" name="message" rows="4" required></textarea>
 
       <button type="submit" class="btn">Send message</button>
-      <p id="form-msg" role="status"></p>
     </form>
   </section>
 
@@ -192,176 +252,5 @@
     <p>&copy; 2026 Shift Footwear</p>
   </footer>
 
-  <script>
-    // ===== Products =====
-    const PRODUCTS = [
-      { id: "street-low",   name: "Street Low",   category: "sneakers", sizes: [5,6,7,8,9,10],     price: 1299, img: "images/S.png" },
-      { id: "daily-walk",   name: "Daily Walk",   category: "casual",   sizes: [6,7,8,9,10,11,12], price: 959,  img: "images/L.png" },
-      { id: "shift-runner", name: "Shift Runner", category: "running",  sizes: [6,7,8,9,10,11],    price: 1499, img: "images/U.png" },
-      { id: "breeze-slide", name: "Breeze Slide", category: "sandals",  sizes: [5,6,7,8,9,10,11],  price: 799,  img: "images/A.png" }
-    ];
-
-    const PROMOS = {
-      SHIFT10:    { label: "10% off your order", type: "percent", value: 10 },
-      WELCOME100: { label: "₱100 off your order", type: "flat",    value: 100 }
-    };
-
-    const peso = n => "₱" + n.toLocaleString("en-PH");
-    const findProduct = id => PRODUCTS.find(p => p.id === id);
-
-    // ===== Cart storage =====
-    let cartData = [];
-    let promoCode = "";
-    try {
-      cartData = JSON.parse(localStorage.getItem("shiftCart")) || [];
-      promoCode = localStorage.getItem("shiftPromo") || "";
-    } catch (e) {}
-
-    function persist() {
-      try {
-        localStorage.setItem("shiftCart", JSON.stringify(cartData));
-        localStorage.setItem("shiftPromo", promoCode);
-      } catch (e) {}
-    }
-    function updateBadge() {
-      const count = cartData.reduce((n, i) => n + i.qty, 0);
-      const el = document.getElementById("cart-count");
-      el.textContent = "(" + count + ")";
-      el.hidden = count === 0;
-    }
-    function addToCart(id, size) {
-      const found = cartData.find(i => i.id === id && i.size === size);
-      if (found) found.qty += 1; else cartData.push({ id, size, qty: 1 });
-      persist(); updateBadge(); renderCart();
-    }
-
-    // ===== Smooth scroll sa nav links =====
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      a.addEventListener("click", e => {
-        const target = document.querySelector(a.getAttribute("href"));
-        if (target) { e.preventDefault(); target.scrollIntoView({ behavior: "smooth" }); }
-      });
-    });
-
-    // ===== Shop =====
-    let activeCat = "all";
-    const grid = document.getElementById("shop-grid");
-    const filterBtns = document.querySelectorAll(".filter-btn");
-
-    function renderShop() {
-      filterBtns.forEach(b => { b.style.fontWeight = b.dataset.cat === activeCat ? "700" : "400"; });
-      const list = PRODUCTS.filter(p => activeCat === "all" || p.category === activeCat);
-      grid.innerHTML = list.map(p => `
-        <div class="card">
-          <img src="${p.img}" alt="${p.name}">
-          <h3>${p.name}</h3>
-          <p class="sizes">${p.category}</p>
-          <p>${peso(p.price)}</p>
-          <select id="size-${p.id}" aria-label="Size for ${p.name}">
-            ${p.sizes.map(s => `<option value="${s}">Size ${s}</option>`).join("")}
-          </select>
-          <button class="btn-small add-btn" data-id="${p.id}">Add to cart</button>
-        </div>`).join("");
-    }
-    filterBtns.forEach(b => b.addEventListener("click", () => { activeCat = b.dataset.cat; renderShop(); }));
-    grid.addEventListener("click", e => {
-      const btn = e.target.closest(".add-btn");
-      if (!btn) return;
-      addToCart(btn.dataset.id, document.getElementById("size-" + btn.dataset.id).value);
-      btn.textContent = "Added ✓";
-      setTimeout(() => (btn.textContent = "Add to cart"), 1000);
-    });
-
-    // Category / "View details" links mo-filter sa shop
-    document.querySelectorAll("[data-category]").forEach(a =>
-      a.addEventListener("click", () => { activeCat = a.dataset.category; renderShop(); }));
-
-    // ===== Cart =====
-    const itemsBox = document.getElementById("cart-items");
-    const summary = document.getElementById("cart-summary");
-    const promoMsg = document.getElementById("promo-msg");
-
-    function totals() {
-      const subtotal = cartData.reduce((n, i) => n + findProduct(i.id).price * i.qty, 0);
-      const promo = PROMOS[promoCode];
-      let discount = 0;
-      if (promo) discount = promo.type === "percent" ? Math.round(subtotal * promo.value / 100) : Math.min(promo.value, subtotal);
-      return { subtotal, discount, total: subtotal - discount };
-    }
-
-    function renderCart() {
-      if (!cartData.length) {
-        itemsBox.innerHTML = '<p>Your cart is empty. <a href="#shop" class="text-link">Go to the shop</a></p>';
-        summary.hidden = true;
-        return;
-      }
-      summary.hidden = false;
-      itemsBox.innerHTML = cartData.map((i, idx) => {
-        const p = findProduct(i.id);
-        return `
-        <p>
-          <strong>${p.name}</strong> – Size ${i.size} – ${peso(p.price)} each<br>
-          <button data-act="dec" data-i="${idx}" aria-label="Decrease">−</button>
-          ${i.qty}
-          <button data-act="inc" data-i="${idx}" aria-label="Increase">+</button>
-          = ${peso(p.price * i.qty)}
-          <button data-act="del" data-i="${idx}" aria-label="Remove">Remove</button>
-        </p>`;
-      }).join("");
-      const t = totals();
-      document.getElementById("sum-subtotal").textContent = peso(t.subtotal);
-      document.getElementById("sum-discount").textContent = "−" + peso(t.discount);
-      document.getElementById("sum-total").textContent = peso(t.total);
-    }
-
-    itemsBox.addEventListener("click", e => {
-      const b = e.target.closest("button[data-act]");
-      if (!b) return;
-      const i = +b.dataset.i;
-      if (b.dataset.act === "inc") cartData[i].qty++;
-      if (b.dataset.act === "dec") cartData[i].qty = Math.max(1, cartData[i].qty - 1);
-      if (b.dataset.act === "del") cartData.splice(i, 1);
-      persist(); updateBadge(); renderCart();
-    });
-
-    function applyPromo(code) {
-      if (PROMOS[code]) { promoCode = code; promoMsg.textContent = "Applied: " + PROMOS[code].label; }
-      else { promoCode = ""; promoMsg.textContent = "Invalid promo code."; }
-      persist(); renderCart();
-    }
-    document.getElementById("promo-apply").addEventListener("click", () =>
-      applyPromo(document.getElementById("promo-code").value.trim().toUpperCase()));
-
-    document.getElementById("checkout-btn").addEventListener("click", () => {
-      const t = totals();
-      cartData = []; promoCode = "";
-      persist(); updateBadge();
-      itemsBox.innerHTML = "<p>Thank you for your order! Total: " + peso(t.total) + ".</p>";
-      summary.hidden = true;
-    });
-
-    // ===== Promotions: gamiton ang code =====
-    document.querySelectorAll(".copy-code").forEach(b => b.addEventListener("click", () => {
-      document.getElementById("promo-code").value = b.dataset.code;
-      applyPromo(b.dataset.code);
-      b.textContent = "Code applied ✓ (see cart)";
-    }));
-
-    // ===== Contact form =====
-    const form = document.getElementById("contact-form");
-    form.addEventListener("submit", e => {
-      e.preventDefault();
-      document.getElementById("form-msg").textContent =
-        "Thanks, " + form.name.value + "! We got your message and will reply to " + form.email.value + ".";
-      form.reset();
-    });
-
-    // ===== Start =====
-    if (promoCode) {
-      document.getElementById("promo-code").value = promoCode;
-      promoMsg.textContent = "Applied: " + PROMOS[promoCode].label;
-    }
-    renderShop(); renderCart(); updateBadge();
-  </script>
 </body>
 </html>
